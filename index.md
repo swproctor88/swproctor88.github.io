@@ -43,7 +43,7 @@ Overall, completing this program has prepared me to continue developing professi
 My CS 499 code review examines the original artifacts selected for this ePortfolio. The review discusses existing functionality, areas that could be improved, the enhancements I planned to complete, and how those improvements relate to the Computer Science program outcomes.
 
 **Code Review Video:**  
-`ADD CODE REVIEW VIDEO LINK HERE`
+[Watch the CS 499 Code Review on YouTube](https://youtu.be/vLn4Q0Qwook)
 
 ---
 
