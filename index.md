@@ -63,6 +63,8 @@ For the CS 499 enhancement, I improved the structure and reliability of the appl
 
 ### Enhancement Narrative
 
+[Download Software Design Narrative](narratives/software-design-narrative.docx)
+
 The enhancement of the Contact Service allowed me to revisit an earlier software project and apply skills that I developed later in the Computer Science program. The original application provided the required contact-management functionality, but the enhancement gave me an opportunity to improve the structure, validation, exception handling, and testing of the application. Instead of only focusing on whether the program worked, I focused on making the software easier to maintain, test, and expand.
 
 One of the most important lessons from this enhancement was that software quality depends on more than producing the expected output. Good software design also requires clear responsibilities, predictable behavior, useful error handling, and testing that verifies both normal and invalid conditions. The enhancement helped demonstrate my growth in software engineering and my ability to analyze existing code and identify specific areas where the design could be improved.
@@ -85,6 +87,8 @@ The CS 499 enhancement focused on improving how the agent learns and evaluates i
 
 ### Enhancement Narrative
 
+[Download Algorithms Narrative](narratives/algorithms-narrative.docx)
+
 Enhancing the Pirate Intelligent Agent helped me better understand the relationship between algorithms, data, and system behavior. The project required more than simply changing code. I had to consider how changes to training, exploration, memory, and action selection affected the overall performance of the intelligent agent.
 
 The enhancement strengthened my ability to analyze algorithms and test whether changes actually produced better results. It also demonstrated the importance of measuring system performance instead of assuming that an algorithm is working correctly. Through this process, I gained more experience evaluating trade-offs and making improvements based on the behavior of the completed system.
@@ -106,6 +110,8 @@ For CS 499, I expanded the database functionality and improved the way the appli
 [View Enhanced CS 340 Grazioso Salvare Project](https://github.com/swproctor88/swproctor88.github.io/tree/main/databases-enhanced)
 
 ### Enhancement Narrative
+
+[Download Databases Narrative](narratives/databases-narrative.docx)
 
 The database enhancement gave me an opportunity to work with a much larger dataset and examine how database design decisions affect application performance. The original project successfully demonstrated CRUD operations and MongoDB connectivity, but the enhanced version allowed me to improve query safety, data validation, indexing, pagination, aggregation, and performance analysis.
 
